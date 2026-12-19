@@ -3,7 +3,7 @@
 
 package:
   name: r-openair
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0898c4f07de67d31c1f6bda11cc006a1ebcb7ca46d8dec5818398892f4e629e1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
